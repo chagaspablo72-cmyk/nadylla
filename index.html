@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pra você 💖</title>
+  <meta charset="UTF-8">
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, "Segoe UI Emoji", "Apple Color Emoji", sans-serif;
+      background: linear-gradient(#ffe6f0, #ffb6c1);
+      margin-top: 100px;
+      overflow-y: auto;
+      padding-bottom: 100px; /* adicionado */
+    }
+
+    h1 {
+      color: #ff4d6d;
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 20px;
+      color: #333;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .heart {
+      font-size: 30px;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+
+    #mensagem {
+      display: none;
+      margin-top: 20px;
+    }
+
+    /* 💖 CORAÇÕES CAINDO (adicionado) */
+    .falling-heart {
+      position: fixed;
+      top: -10px;
+      font-size: 20px;
+      animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+  </style>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagem").style.display = "block";
+    }
+
+    /* 💖 FUNÇÃO DOS CORAÇÕES (adicionado) */
+    function criarCoracao() {
+      const heart = document.createElement("div");
+      heart.classList.add("falling-heart");
+      heart.innerText = "💖";
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 5000);
+    }
+
+    setInterval(criarCoracao, 400);
+  </script>
+
+</head>
+
+<body>
+
+  <h1>oii minha vida💖</h1>
+
+  <p>
+    Eu fiz isso pra você meu amor... 🥺 <br><br>
+    Mesmo de longe, você tá sempre comigo... 💖
+  </p>
+
+  <button onclick="mostrarMensagem()">Clique aqui 💌</button>
+
+  <div id="mensagem">
+    <p>
+      Queria te falar o quanto você é importante pra mim, mesmo com toda<br> essa distância,
+conversar com você virou uma das melhores coisas que eu tenho 💕<br><br>
+
+Eu gosto muito da gente, do nosso jeito, do carinho que a gente<br> tem um com o outro  
+Mesmo sem a gente ter oficializado<br> nada ainda, mas isso está sendo muito especial
+pra mim ❤️<br><br>
+
+Eu sei que a gente nunca se viu “pessoalmente”, mas todo dia dá vontade<br> de te ter aqui perto de mim, de poder te abraçar e viver momentos simples com você<br><br>
+Mas mesmo assim, eu continuo aqui, porque você vale muito a pena, meu amor.🤍<br><br>
+
+Você me faz muito bem, me faz sorrir, me faz sentir algo que é difícil<br> de explicar, minha vida... só sei que é muito bom 🥰  
+E eu quero<br> continuar vivendo isso com você, cada dia mais.<br><br>
+
+Eu te amo muito ❤️
+    </p>
+    <div class="heart">💖</div>
+  </div>
+
+</body>
+</html>
